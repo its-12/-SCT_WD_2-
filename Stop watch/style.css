@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #FADADD 0%, #FFF5EE 100%); /* Pale pink and off-white gradient */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: #D8BFD8; /* Thistle (a soft purple-pink) */
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.stopwatch-display {
+    background: linear-gradient(135deg, #FFC0CB 0%, #FFB6C1 100%); /* Light Pink gradient */
+    color: #5D4037; /* A gentle brown for contrast */
+    font-size: 3.5rem;
+    font-weight: 700;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(255, 192, 203, 0.4);
+    font-family: 'Courier New', monospace;
+    letter-spacing: 2px;
+}
+
+.controls {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    min-width: 120px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn:active {
+    transform: translateY(-1px);
+}
+
+.start-btn {
+    background: linear-gradient(135deg, #FF69B4 0%, #FF1493 100%); /* Vibrant hot pink */
+    color: white;
+}
+
+.pause-btn {
+    background: linear-gradient(135deg, #FFB6C1 0%, #F8BBD0 100%); /* Soft light pink */
+    color: #5D4037;
+}
+
+.reset-btn {
+    background: linear-gradient(135deg, #FFF0F5 0%, #F5DEB3 100%); /* Lavender blush and beige */
+    color: #5D4037;
+}
+
+.lap-btn {
+    background: linear-gradient(135deg, #B2DFDB 0%, #80CBC4 100%); /* Gentle mint green for contrast */
+    color: #5D4037;
+}
+
+.lap-section {
+    margin-top: 20px;
+}
+
+.lap-title {
+    font-size: 1.5rem;
+    color: #D8BFD8;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.lap-times {
+    max-height: 300px;
+    overflow-y: auto;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #FFB6C1 0%, #F0F4F8 100%);
+    padding: 15px;
+}
+
+.lap-time {
+    background: rgba(255, 255, 255, 0.9);
+    margin: 8px 0;
+    padding: 12px 20px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 500;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.lap-time:hover {
+    transform: scale(1.02);
+}
+
+.lap-number {
+    background: linear-gradient(135deg, #FF69B4 0%, #FF1493 100%);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.lap-duration {
+    font-family: 'Courier New', monospace;
+    font-weight: 700;
+    color: #5D4037;
+}
+
+.no-laps {
+    color: #718096;
+    font-style: italic;
+    padding: 20px;
+}
+
+/* Custom scrollbar */
+.lap-times::-webkit-scrollbar {
+    width: 8px;
+}
+
+.lap-times::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+}
+
+.lap-times::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #FFB6C1 0%, #FFC0CB 100%);
+    border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 30px 20px;
+    }
+    
+    .stopwatch-display {
+        font-size: 2.5rem;
+        padding: 20px;
+    }
+    
+    .btn {
+        padding: 12px 20px;
+        font-size: 1rem;
+        min-width: 100px;
+    }
+    
+    .controls {
+        gap: 10px;
+    }
+}
